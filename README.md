@@ -1,6 +1,6 @@
-# [A Fully Dual Domain Decomposition Method for Extreme Learning Machines Using GenEO Spectral Coarse Spaces] (WIP)
+# A Fully Dual Domain Decomposition Method for Extreme Learning Machines Using GenEO Spectral Coarse Spaces (WIP)
 
-Official PyTorch implementation for the paper **"[A Fully Dual Domain Decomposition Method for Extreme Learning Machines Using GenEO Spectral Coarse Spaces]"** by [Byungeun Ryoo], [Jun Choi], and [Chang-Ock Lee] ([Venue/Year], [arXiv link]).
+Official PyTorch implementation for the paper **"A Fully Dual Domain Decomposition Method for Extreme Learning Machines Using GenEO Spectral Coarse Spaces"** by Byungeun Ryoo, Jun Choi, and Chang-Ock Lee ([Venue/Year], [arXiv link]).
 
 ## Overview
 This repository provides the solver implementations and experiment scripts for solving 2D PDEs (Poisson, Space-Time Wave, Steady Stokes, and Heterogeneous Diffusion) using Domain Decomposition with Extreme Learning Machines (ELMs) and two-level deflation/GenEO preconditioning (**FD3**), alongside comparisons against **DDELM** and **Block RRQR-LSQR**.
