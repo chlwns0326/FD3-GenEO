@@ -119,9 +119,9 @@ All experiment batch scripts (`.sh`) are located directly in `Exp/` and write th
 
 | Paper Section / Table | Script Path | Description |
 | :--- | :--- | :--- |
-| **Baseline Weak Scaling** | `Exp/exp_basic.sh` | Weak scaling across Poisson, Wave, and Stokes ($N^2 \in [4, 4096]$) |
+| **Table 1-3** | `Exp/exp_basic.sh` | Base experiments for Poisson, Wave, and Stokes ($N^2 \in [4, 4096]$) |
 | **CG Convergence Plots** | `Exp/exp_fig_cg.sh` | Generates `.pt` trajectory histories for `cg_plot.py` |
-| **Table 4** | `Exp/Exp_tab_4_N_1234567.sh` | Strong scaling ($N^2 \in [4, 4096]$) for fixed problem frequency |
+| **Table 4** | `Exp/Exp_tab_4_N_1234567.sh` | Scaling ($N^2 \in [4, 4096]$) for fixed problem frequency |
 | **Table 6** | `Exp/Exp_tab_6_oddN_1234567.sh` | Odd subdomain grids ($N \in \{3, 5, 9, 15\}$) for `FD3-RB` vs. `FD3` |
 | **Table 7** | `Exp/Exp_tab_7_HeteroCoeff_1234567.sh` | High-contrast heterogeneous diffusion (`hetero_16`) |
 | **Table 8** | `Exp/Exp_tab_8_cost_1234567.sh` | Serial/parallel wall-clock time and peak memory usage |
