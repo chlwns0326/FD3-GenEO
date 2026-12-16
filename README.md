@@ -1,6 +1,6 @@
-# [Paper Title] (WIP)
+# [A Fully Dual Domain Decomposition Method for Extreme Learning Machines Using GenEO Spectral Coarse Spaces] (WIP)
 
-Official PyTorch implementation for the paper **"[Paper Title]"** by [Author 1], [Author 2], and [Author 3] ([Venue/Year], [arXiv link]).
+Official PyTorch implementation for the paper **"[A Fully Dual Domain Decomposition Method for Extreme Learning Machines Using GenEO Spectral Coarse Spaces]"** by [Byungeun Ryoo], [Jun Choi], and [Chang-Ock Lee] ([Venue/Year], [arXiv link]).
 
 ## Overview
 This repository provides the solver implementations and experiment scripts for solving 2D PDEs (Poisson, Space-Time Wave, Steady Stokes, and Heterogeneous Diffusion) using Domain Decomposition with Extreme Learning Machines (ELMs) and two-level deflation/GenEO preconditioning (**FD3**), alongside comparisons against **DDELM** and **Block RRQR-LSQR**.
@@ -15,8 +15,8 @@ The code runs on CPU in double precision (`torch.float64`).
 * **Tested Environment:** Python `3.14.7`, PyTorch `2.10.0`, NumPy `2.5.3`, SciPy `1.18.1`, Matplotlib `3.11.2`, `psutil` `7.2.2`.
 
 ```bash
-git clone https://github.com<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/chlwns0326/FD3-GenEO.git
+cd FD3-GenEO
 pip install -r requirements.txt
 ```
 
