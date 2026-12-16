@@ -1,0 +1,997 @@
+Seed: 1234567
+
+FD3-Red
+
+N:4, test_4 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.004s
+Stage 1-2: time for generating local problems: 1.375s
+Detail 1-2: pre stage: 0.000s | parallel max: 0.933s
+Stage 2: time for local SVDs for additive Schwarz: 0.004s
+Detail 2: pre stage: 0.002s | parallel max: 0.000s
+Stage 3: time for solving generalized eigvalue problems: 0.012s
+Detail 3: pre stage: 0.000s | parallel max: 0.006s | post stage: 0.000s
+Stage 4-1: time for assembling the coarse problem: 0.002s
+Stage 4-2: time for solving the coarse problem by Cholesky: 0.000s | coarse size: 14
+Stage 5-1: time for preparing CG: 0.001s
+problem size: 644
+approx cond: 3.0895e+01
+Stage 5-2: total time for Main CG: 0.027s
+Stage 6: time for computing the solution: 0.001s
+Detail 6: 6-1 (serial): 0.000s | 6-2 (serial): 0.000s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.000s
+Setup time: (serial|parallel): 0.018s | 0.012s
+Solve time: (serial|parallel): 0.028s | 0.028s
+Memory Peak: 1.276GiB
+cg_cond iters:    23 | residual: 2.3126e-08
+Total time: 1.427s
+rel l2 err (u1)  : 5.8017e-08 | (u2): 6.2770e-08 | (u): 6.0440e-08
+rel l2 err (p)   : 2.1366e-07
+abs l2 err (u1)  : 2.9007e-08 | (u2): 3.1384e-08 | (u): 3.0219e-08
+abs l2 err (p)   : 2.7058e-06
+rel h1 err (u1)  : 1.7758e-07 | (u2): 1.9553e-07
+interior res     : 1.5740e-06
+div(u) res       : 3.0006e-07
+cont jump [u]    : 1.5691e-07
+cont jump [p]    : 7.5225e-06
+traction jump    : 4.7312e-06
+max local PDE    : 3.1720e-04
+max local div(u) : 5.5437e-05
+max local BC     : 1.8847e-06
+max jump [u]     : 2.4211e-06
+max jump [p]     : 1.1705e-04
+max trac jump    : 9.4219e-05
+weight norm ||a||: 4.7389e+07 (u1: 1.8107e+07 | u2: 1.8713e+07 | p: 3.9594e+07)
+Error computation time: 0.581s
+Job done!
+
+N:16, test_8 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.017s
+Stage 1-2: time for generating local problems: 3.257s
+Detail 1-2: pre stage: 0.000s | parallel max: 0.920s
+Stage 2: time for local SVDs for additive Schwarz: 0.021s
+Detail 2: pre stage: 0.012s | parallel max: 0.001s
+Stage 3: time for solving generalized eigvalue problems: 0.107s
+Detail 3: pre stage: 0.000s | parallel max: 0.023s | post stage: 0.001s
+Stage 4-1: time for assembling the coarse problem: 0.012s
+Stage 4-2: time for solving the coarse problem by Cholesky: 0.000s | coarse size: 153
+Stage 5-1: time for preparing CG: 0.003s
+problem size: 3904
+approx cond: 2.1512e+01
+Stage 5-2: total time for Main CG: 0.186s
+Stage 6: time for computing the solution: 0.005s
+Detail 6: 6-1 (serial): 0.000s | 6-2 (serial): 0.000s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.000s
+Setup time: (serial|parallel): 0.143s | 0.052s
+Solve time: (serial|parallel): 0.190s | 0.187s
+Memory Peak: 1.452GiB
+cg_cond iters:    30 | residual: 3.0785e-08
+Total time: 3.608s
+rel l2 err (u1)  : 6.6439e-08 | (u2): 6.8213e-08 | (u): 6.7332e-08
+rel l2 err (p)   : 1.7934e-07
+abs l2 err (u1)  : 3.3219e-08 | (u2): 3.4105e-08 | (u): 3.3665e-08
+abs l2 err (p)   : 4.5423e-06
+rel h1 err (u1)  : 2.0067e-07 | (u2): 2.1497e-07
+interior res     : 6.8495e-06
+div(u) res       : 8.3218e-07
+cont jump [u]    : 1.6404e-07
+cont jump [p]    : 1.7808e-05
+traction jump    : 5.9328e-06
+max local PDE    : 1.3377e-03
+max local div(u) : 2.0326e-04
+max local BC     : 3.3094e-06
+max jump [u]     : 2.7684e-06
+max jump [p]     : 3.6606e-04
+max trac jump    : 1.5475e-04
+weight norm ||a||: 1.0330e+08 (u1: 5.5973e+07 | u2: 4.3299e+07 | p: 7.5249e+07)
+Error computation time: 1.061s
+Job done!
+
+N:64, test_16 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.026s
+Stage 1-2: time for generating local problems: 11.133s
+Detail 1-2: pre stage: 0.000s | parallel max: 0.960s
+Stage 2: time for local SVDs for additive Schwarz: 0.126s
+Detail 2: pre stage: 0.072s | parallel max: 0.007s
+Stage 3: time for solving generalized eigvalue problems: 0.563s
+Detail 3: pre stage: 0.001s | parallel max: 0.026s | post stage: 0.008s
+Stage 4-1: time for assembling the coarse problem: 0.076s
+Stage 4-2: time for solving the coarse problem by Cholesky: 0.001s | coarse size: 829
+Stage 5-1: time for preparing CG: 0.025s
+problem size: 18320
+approx cond: 4.0209e+01
+Stage 5-2: total time for Main CG: 1.239s
+Stage 6: time for computing the solution: 0.114s
+Detail 6: 6-1 (serial): 0.002s | 6-2 (serial): 0.001s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.014s
+Setup time: (serial|parallel): 0.792s | 0.216s
+Solve time: (serial|parallel): 1.353s | 1.256s
+Memory Peak: 2.244GiB
+cg_cond iters:    41 | residual: 9.4800e-08
+Total time: 13.306s
+rel l2 err (u1)  : 8.9439e-08 | (u2): 7.0253e-08 | (u): 8.0420e-08
+rel l2 err (p)   : 1.6767e-07
+abs l2 err (u1)  : 4.4718e-08 | (u2): 3.5125e-08 | (u): 4.0209e-08
+abs l2 err (p)   : 8.4932e-06
+rel h1 err (u1)  : 2.0506e-07 | (u2): 2.1311e-07
+interior res     : 3.0066e-05
+div(u) res       : 1.7201e-06
+cont jump [u]    : 1.7175e-07
+cont jump [p]    : 3.2742e-05
+traction jump    : 1.3117e-05
+max local PDE    : 7.6075e-03
+max local div(u) : 4.9843e-04
+max local BC     : 4.9464e-06
+max jump [u]     : 5.0387e-06
+max jump [p]     : 9.3722e-04
+max trac jump    : 5.5012e-04
+weight norm ||a||: 2.1445e+08 (u1: 1.1027e+08 | u2: 9.2131e+07 | p: 1.5918e+08)
+Error computation time: 3.298s
+Job done!
+
+N:256, test_32 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.059s
+Stage 1-2: time for generating local problems: 40.969s
+Detail 1-2: pre stage: 0.000s | parallel max: 0.956s
+Stage 2: time for local SVDs for additive Schwarz: 0.517s
+Detail 2: pre stage: 0.303s | parallel max: 0.001s
+Stage 3: time for solving generalized eigvalue problems: 2.376s
+Detail 3: pre stage: 0.003s | parallel max: 0.022s | post stage: 0.024s
+Stage 4-1: time for assembling the coarse problem: 0.278s
+Stage 4-2: time for solving the coarse problem by Cholesky: 0.019s | coarse size: 3731
+Stage 5-1: time for preparing CG: 0.092s
+problem size: 78736
+approx cond: 1.6309e+02
+Stage 5-2: total time for Main CG: 10.527s
+Stage 6: time for computing the solution: 0.383s
+Detail 6: 6-1 (serial): 0.010s | 6-2 (serial): 0.006s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.014s
+Setup time: (serial|parallel): 3.282s | 0.742s
+Solve time: (serial|parallel): 10.910s | 10.557s
+Memory Peak: 8.139GiB
+cg_cond iters:    72 | residual: 1.7688e-07
+Total time: 55.223s
+rel l2 err (u1)  : 1.0582e-07 | (u2): 8.6317e-08 | (u): 9.6564e-08
+rel l2 err (p)   : 1.4753e-07
+abs l2 err (u1)  : 5.2910e-08 | (u2): 4.3157e-08 | (u): 4.8281e-08
+abs l2 err (p)   : 1.4946e-05
+rel h1 err (u1)  : 2.0753e-07 | (u2): 2.0758e-07
+interior res     : 1.2914e-04
+div(u) res       : 3.5378e-06
+cont jump [u]    : 1.8781e-07
+cont jump [p]    : 7.0701e-05
+traction jump    : 2.2830e-05
+max local PDE    : 7.8107e-02
+max local div(u) : 1.8098e-03
+max local BC     : 4.1098e-06
+max jump [u]     : 9.1295e-06
+max jump [p]     : 2.6263e-03
+max trac jump    : 1.1754e-03
+weight norm ||a||: 4.5849e+08 (u1: 2.2106e+08 | u2: 2.2018e+08 | p: 3.3596e+08)
+Error computation time: 12.613s
+Job done!
+
+N:1024, test_64 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.179s
+Stage 1-2: time for generating local problems: 158.877s
+Detail 1-2: pre stage: 0.001s | parallel max: 1.124s
+Stage 2: time for local SVDs for additive Schwarz: 2.057s
+Detail 2: pre stage: 1.159s | parallel max: 0.001s
+Stage 3: time for solving generalized eigvalue problems: 9.448s
+Detail 3: pre stage: 0.010s | parallel max: 0.021s | post stage: 0.102s
+Stage 4-1: time for assembling the coarse problem: 1.197s
+Stage 4-2: time for solving the coarse problem by Cholesky: 0.786s | coarse size: 15843
+Stage 5-1: time for preparing CG: 0.345s
+problem size: 325904
+approx cond: 6.6916e+02
+Stage 5-2: total time for Main CG: 88.825s
+Stage 6: time for computing the solution: 1.568s
+Detail 6: 6-1 (serial): 0.051s | 6-2 (serial): 0.074s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.012s
+Setup time: (serial|parallel): 13.833s | 3.621s
+Solve time: (serial|parallel): 90.393s | 88.962s
+Memory Peak: 32.969GiB
+cg_cond iters:   131 | residual: 4.4652e-07
+Total time: 263.288s
+rel l2 err (u1)  : 1.4125e-07 | (u2): 1.0593e-07 | (u): 1.2484e-07
+rel l2 err (p)   : 1.4446e-07
+abs l2 err (u1)  : 7.0621e-08 | (u2): 5.2962e-08 | (u): 6.2419e-08
+abs l2 err (p)   : 2.9271e-05
+rel h1 err (u1)  : 2.0975e-07 | (u2): 2.0769e-07
+interior res     : 5.3723e-04
+div(u) res       : 7.4954e-06
+cont jump [u]    : 2.0040e-07
+cont jump [p]    : 1.4477e-04
+traction jump    : 4.5670e-05
+max local PDE    : 3.1316e-01
+max local div(u) : 3.6600e-03
+max local BC     : 6.2300e-06
+max jump [u]     : 1.5990e-05
+max jump [p]     : 5.6430e-03
+max trac jump    : 2.3219e-03
+weight norm ||a||: 9.9492e+08 (u1: 5.0787e+08 | u2: 4.8392e+08 | p: 7.0551e+08)
+Error computation time: 53.491s
+Job done!
+
+N:4096, test_128 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.719s
+Stage 1-2: time for generating local problems: 640.400s
+Detail 1-2: pre stage: 0.004s | parallel max: 1.128s
+Stage 2: time for local SVDs for additive Schwarz: 9.827s
+Detail 2: pre stage: 6.107s | parallel max: 0.002s
+Stage 3: time for solving generalized eigvalue problems: 40.496s
+Detail 3: pre stage: 0.049s | parallel max: 0.027s | post stage: 0.428s
+Stage 4-1: time for assembling the coarse problem: 6.289s
+Stage 4-2: time for solving the coarse problem by Cholesky: 41.674s | coarse size: 65141
+Stage 5-1: time for preparing CG: 2.245s
+problem size: 1325584
+approx cond: 2.7267e+03
+Stage 5-2: total time for Main CG: 849.730s
+Stage 6: time for computing the solution: 8.853s
+Detail 6: 6-1 (serial): 0.283s | 6-2 (serial): 1.019s | 6-3 (parallel max): 0.004s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.114s
+Setup time: (serial|parallel): 100.531s | 56.820s
+Solve time: (serial|parallel): 858.583s | 851.151s
+Memory Peak: 153.775GiB
+cg_cond iters:   217 | residual: 8.7735e-07
+Total time: 1600.275s
+rel l2 err (u1)  : 7.3659e-07 | (u2): 8.8210e-07 | (u): 8.1261e-07
+rel l2 err (p)   : 2.1400e-07
+abs l2 err (u1)  : 3.6828e-07 | (u2): 4.4104e-07 | (u): 4.0629e-07
+abs l2 err (p)   : 8.6720e-05
+rel h1 err (u1)  : 2.0370e-07 | (u2): 2.0355e-07
+interior res     : 2.0998e-03
+div(u) res       : 1.4624e-05
+cont jump [u]    : 1.9462e-07
+cont jump [p]    : 2.8568e-04
+traction jump    : 8.6473e-05
+max local PDE    : 1.4230e+00
+max local div(u) : 8.9141e-03
+max local BC     : 8.5431e-06
+max jump [u]     : 1.5842e-05
+max jump [p]     : 1.5957e-02
+max trac jump    : 6.1617e-03
+weight norm ||a||: 1.9174e+09 (u1: 9.8112e+08 | u2: 9.3477e+08 | p: 1.3565e+09)
+Error computation time: 285.322s
+Job done!
+
+
+FD3-Full
+
+N:4, test_4 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.004s
+Stage 1-2: time for generating local problems: 1.478s
+Detail 1-2: pre stage: 0.000s | parallel max: 1.012s
+Stage 2: time for local SVDs for additive Schwarz: 0.004s
+Detail 2: pre stage: 0.003s | parallel max: 0.001s
+Stage 3: time for solving generalized eigvalue problems: 0.027s
+Detail 3: pre stage: 0.000s | parallel max: 0.007s | post stage: 0.000s
+Stage 4-1: time for assembling the coarse problem: 0.002s
+Stage 4-2: time for solving the coarse problem by Cholesky: 0.000s | coarse size: 24
+Stage 5-1: time for preparing CG: 0.001s
+problem size: 644
+approx cond: 3.2340e+01
+Stage 5-2: total time for Main CG: 0.024s
+Stage 6: time for computing the solution: 0.001s
+Detail 6: 6-1 (serial): 0.000s | 6-2 (serial): 0.000s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.000s
+Setup time: (serial|parallel): 0.034s | 0.013s
+Solve time: (serial|parallel): 0.025s | 0.025s
+Memory Peak: 1.286GiB
+cg_cond iters:    22 | residual: 9.5961e-09
+Total time: 1.542s
+rel l2 err (u1)  : 5.7860e-08 | (u2): 6.2612e-08 | (u): 6.0283e-08
+rel l2 err (p)   : 2.1370e-07
+abs l2 err (u1)  : 2.8929e-08 | (u2): 3.1305e-08 | (u): 3.0140e-08
+abs l2 err (p)   : 2.7063e-06
+rel h1 err (u1)  : 1.7758e-07 | (u2): 1.9552e-07
+interior res     : 1.5741e-06
+div(u) res       : 3.0007e-07
+cont jump [u]    : 1.5686e-07
+cont jump [p]    : 7.5229e-06
+traction jump    : 4.7304e-06
+max local PDE    : 3.1725e-04
+max local div(u) : 5.5439e-05
+max local BC     : 1.8840e-06
+max jump [u]     : 2.4222e-06
+max jump [p]     : 1.1713e-04
+max trac jump    : 9.4193e-05
+weight norm ||a||: 4.7393e+07 (u1: 1.8106e+07 | u2: 1.8709e+07 | p: 3.9601e+07)
+Error computation time: 0.461s
+Job done!
+
+N:16, test_8 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.018s
+Stage 1-2: time for generating local problems: 3.208s
+Detail 1-2: pre stage: 0.000s | parallel max: 0.922s
+Stage 2: time for local SVDs for additive Schwarz: 0.020s
+Detail 2: pre stage: 0.011s | parallel max: 0.001s
+Stage 3: time for solving generalized eigvalue problems: 0.182s
+Detail 3: pre stage: 0.000s | parallel max: 0.020s | post stage: 0.002s
+Stage 4-1: time for assembling the coarse problem: 0.014s
+Stage 4-2: time for solving the coarse problem by Cholesky: 0.000s | coarse size: 289
+Stage 5-1: time for preparing CG: 0.003s
+problem size: 3904
+approx cond: 2.3093e+01
+Stage 5-2: total time for Main CG: 0.140s
+Stage 6: time for computing the solution: 0.005s
+Detail 6: 6-1 (serial): 0.000s | 6-2 (serial): 0.000s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.000s
+Setup time: (serial|parallel): 0.220s | 0.051s
+Solve time: (serial|parallel): 0.145s | 0.141s
+Memory Peak: 1.546GiB
+cg_cond iters:    26 | residual: 1.7837e-08
+Total time: 3.591s
+rel l2 err (u1)  : 6.6361e-08 | (u2): 6.8222e-08 | (u): 6.7298e-08
+rel l2 err (p)   : 1.7933e-07
+abs l2 err (u1)  : 3.3179e-08 | (u2): 3.4110e-08 | (u): 3.3648e-08
+abs l2 err (p)   : 4.5420e-06
+rel h1 err (u1)  : 2.0064e-07 | (u2): 2.1493e-07
+interior res     : 6.8497e-06
+div(u) res       : 8.3222e-07
+cont jump [u]    : 1.6404e-07
+cont jump [p]    : 1.7801e-05
+traction jump    : 5.9329e-06
+max local PDE    : 1.3377e-03
+max local div(u) : 2.0328e-04
+max local BC     : 3.3124e-06
+max jump [u]     : 2.7673e-06
+max jump [p]     : 3.6560e-04
+max trac jump    : 1.5475e-04
+weight norm ||a||: 1.0328e+08 (u1: 5.5966e+07 | u2: 4.3301e+07 | p: 7.5231e+07)
+Error computation time: 1.142s
+Job done!
+
+N:64, test_16 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.026s
+Stage 1-2: time for generating local problems: 11.166s
+Detail 1-2: pre stage: 0.000s | parallel max: 0.950s
+Stage 2: time for local SVDs for additive Schwarz: 0.115s
+Detail 2: pre stage: 0.066s | parallel max: 0.001s
+Stage 3: time for solving generalized eigvalue problems: 1.109s
+Detail 3: pre stage: 0.001s | parallel max: 0.023s | post stage: 0.011s
+Stage 4-1: time for assembling the coarse problem: 0.091s
+Stage 4-2: time for solving the coarse problem by Cholesky: 0.003s | coarse size: 1587
+Stage 5-1: time for preparing CG: 0.022s
+problem size: 18320
+approx cond: 3.6821e+01
+Stage 5-2: total time for Main CG: 1.293s
+Stage 6: time for computing the solution: 0.144s
+Detail 6: 6-1 (serial): 0.002s | 6-2 (serial): 0.001s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.011s
+Setup time: (serial|parallel): 1.341s | 0.218s
+Solve time: (serial|parallel): 1.437s | 1.307s
+Memory Peak: 2.406GiB
+cg_cond iters:    38 | residual: 2.8948e-08
+Total time: 13.970s
+rel l2 err (u1)  : 8.9315e-08 | (u2): 7.0276e-08 | (u): 8.0361e-08
+rel l2 err (p)   : 1.6766e-07
+abs l2 err (u1)  : 4.4656e-08 | (u2): 3.5137e-08 | (u): 4.0179e-08
+abs l2 err (p)   : 8.4928e-06
+rel h1 err (u1)  : 2.0504e-07 | (u2): 2.1314e-07
+interior res     : 3.0065e-05
+div(u) res       : 1.7201e-06
+cont jump [u]    : 1.7171e-07
+cont jump [p]    : 3.2743e-05
+traction jump    : 1.3117e-05
+max local PDE    : 7.6076e-03
+max local div(u) : 4.9837e-04
+max local BC     : 4.9447e-06
+max jump [u]     : 5.0369e-06
+max jump [p]     : 9.3726e-04
+max trac jump    : 5.5020e-04
+weight norm ||a||: 2.1445e+08 (u1: 1.1027e+08 | u2: 9.2126e+07 | p: 1.5919e+08)
+Error computation time: 3.194s
+Job done!
+
+N:256, test_32 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.063s
+Stage 1-2: time for generating local problems: 40.733s
+Detail 1-2: pre stage: 0.000s | parallel max: 0.965s
+Stage 2: time for local SVDs for additive Schwarz: 0.504s
+Detail 2: pre stage: 0.288s | parallel max: 0.001s
+Stage 3: time for solving generalized eigvalue problems: 4.974s
+Detail 3: pre stage: 0.003s | parallel max: 0.027s | post stage: 0.100s
+Stage 4-1: time for assembling the coarse problem: 0.442s
+Stage 4-2: time for solving the coarse problem by Cholesky: 0.089s | coarse size: 7210
+Stage 5-1: time for preparing CG: 0.114s
+problem size: 78736
+approx cond: 1.4696e+02
+Stage 5-2: total time for Main CG: 10.941s
+Stage 6: time for computing the solution: 0.447s
+Detail 6: 6-1 (serial): 0.009s | 6-2 (serial): 0.017s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.012s
+Setup time: (serial|parallel): 6.123s | 1.064s
+Solve time: (serial|parallel): 11.388s | 10.979s
+Memory Peak: 7.470GiB
+cg_cond iters:    68 | residual: 8.1123e-08
+Total time: 58.309s
+rel l2 err (u1)  : 1.0857e-07 | (u2): 9.2449e-08 | (u): 1.0083e-07
+rel l2 err (p)   : 1.4753e-07
+abs l2 err (u1)  : 5.4286e-08 | (u2): 4.6223e-08 | (u): 5.0416e-08
+abs l2 err (p)   : 1.4946e-05
+rel h1 err (u1)  : 2.0754e-07 | (u2): 2.0758e-07
+interior res     : 1.2914e-04
+div(u) res       : 3.5381e-06
+cont jump [u]    : 1.8786e-07
+cont jump [p]    : 7.0693e-05
+traction jump    : 2.2829e-05
+max local PDE    : 7.8097e-02
+max local div(u) : 1.8097e-03
+max local BC     : 4.1066e-06
+max jump [u]     : 9.1235e-06
+max jump [p]     : 2.6251e-03
+max trac jump    : 1.1753e-03
+weight norm ||a||: 4.5849e+08 (u1: 2.2106e+08 | u2: 2.2018e+08 | p: 3.3596e+08)
+Error computation time: 13.502s
+Job done!
+
+N:1024, test_64 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.192s
+Stage 1-2: time for generating local problems: 161.139s
+Detail 1-2: pre stage: 0.001s | parallel max: 1.120s
+Stage 2: time for local SVDs for additive Schwarz: 2.236s
+Detail 2: pre stage: 1.353s | parallel max: 0.001s
+Stage 3: time for solving generalized eigvalue problems: 19.919s
+Detail 3: pre stage: 0.011s | parallel max: 0.028s | post stage: 0.274s
+Stage 4-1: time for assembling the coarse problem: 2.032s
+Stage 4-2: time for solving the coarse problem by Cholesky: 4.520s | coarse size: 30658
+Stage 5-1: time for preparing CG: 0.404s
+problem size: 325904
+approx cond: 6.0277e+02
+Stage 5-2: total time for Main CG: 108.211s
+Stage 6: time for computing the solution: 1.867s
+Detail 6: 6-1 (serial): 0.039s | 6-2 (serial): 0.240s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.012s
+Setup time: (serial|parallel): 29.111s | 8.624s
+Solve time: (serial|parallel): 110.079s | 108.502s
+Memory Peak: 43.285GiB
+cg_cond iters:   119 | residual: 1.7135e-07
+Total time: 300.529s
+rel l2 err (u1)  : 1.4692e-07 | (u2): 1.3095e-07 | (u): 1.3917e-07
+rel l2 err (p)   : 1.4710e-07
+abs l2 err (u1)  : 7.3459e-08 | (u2): 6.5475e-08 | (u): 6.9581e-08
+abs l2 err (p)   : 2.9806e-05
+rel h1 err (u1)  : 2.0975e-07 | (u2): 2.0771e-07
+interior res     : 5.3723e-04
+div(u) res       : 7.4952e-06
+cont jump [u]    : 2.0041e-07
+cont jump [p]    : 1.4476e-04
+traction jump    : 4.5668e-05
+max local PDE    : 3.1318e-01
+max local div(u) : 3.6596e-03
+max local BC     : 6.2336e-06
+max jump [u]     : 1.5991e-05
+max jump [p]     : 5.6395e-03
+max trac jump    : 2.3217e-03
+weight norm ||a||: 9.9490e+08 (u1: 5.0786e+08 | u2: 4.8392e+08 | p: 7.0550e+08)
+Error computation time: 55.784s
+Job done!
+
+N:4096, test_128 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.717s
+Stage 1-2: time for generating local problems: 658.138s
+Detail 1-2: pre stage: 0.004s | parallel max: 1.115s
+Stage 2: time for local SVDs for additive Schwarz: 11.965s
+Detail 2: pre stage: 8.244s | parallel max: 0.002s
+Stage 3: time for solving generalized eigvalue problems: 86.382s
+Detail 3: pre stage: 0.040s | parallel max: 0.029s | post stage: 1.123s
+Stage 4-1: time for assembling the coarse problem: 9.860s
+Stage 4-2: time for solving the coarse problem by Cholesky: 286.558s | coarse size: 126143
+Stage 5-1: time for preparing CG: 2.398s
+problem size: 1325584
+approx cond: 2.4572e+03
+Stage 5-2: total time for Main CG: 1565.602s
+Stage 6: time for computing the solution: 20.444s
+Detail 6: 6-1 (serial): 0.161s | 6-2 (serial): 4.109s | 6-3 (parallel max): 0.002s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.070s
+Setup time: (serial|parallel): 397.163s | 308.255s
+Solve time: (serial|parallel): 1586.046s | 1569.945s
+Memory Peak: 373.599GiB
+cg_cond iters:   225 | residual: 3.2285e-07
+Total time: 2642.087s
+rel l2 err (u1)  : 2.4863e-07 | (u2): 3.5998e-07 | (u): 3.0935e-07
+rel l2 err (p)   : 1.4942e-07
+abs l2 err (u1)  : 1.2431e-07 | (u2): 1.7998e-07 | (u): 1.5467e-07
+abs l2 err (p)   : 6.0551e-05
+rel h1 err (u1)  : 2.0338e-07 | (u2): 2.0293e-07
+interior res     : 2.0998e-03
+div(u) res       : 1.4624e-05
+cont jump [u]    : 1.9463e-07
+cont jump [p]    : 2.8569e-04
+traction jump    : 8.6454e-05
+max local PDE    : 1.4231e+00
+max local div(u) : 8.9147e-03
+max local BC     : 8.5441e-06
+max jump [u]     : 1.5833e-05
+max jump [p]     : 1.5957e-02
+max trac jump    : 6.1603e-03
+weight norm ||a||: 1.9174e+09 (u1: 9.8112e+08 | u2: 9.3477e+08 | p: 1.3565e+09)
+Error computation time: 259.969s
+Job done!
+
+
+FD3-geo
+
+N:4, test_4 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.015s
+Stage 1-2: time for generating local problems: 1.466s
+Detail 1-2: pre stage: 0.000s | parallel max: 1.038s
+Stage 2: time for local SVDs for additive Schwarz: 0.005s
+Detail 2: pre stage: 0.003s | parallel max: 0.001s
+Stage 3: time for assembling the coarse problem in DDELM: 0.002s
+Stage 4: time for solving the coarse problem by Cholesky: 0.000s | coarse size: 6
+Stage 5-1: time for preparing CG: 0.001s
+problem size: 644
+approx cond: 1.3584e+01
+Stage 5-2: total time for Main CG: 0.030s
+Stage 6: time for computing the solution: 0.001s
+Detail 6: 6-1 (serial): 0.000s | 6-2 (serial): 0.000s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.000s
+Setup time: (serial|parallel): 0.008s | 0.007s
+Solve time: (serial|parallel): 0.031s | 0.030s
+Memory Peak: 1.292GiB
+cg_cond iters:    20 | residual: 1.3949e-08
+Total time: 1.520s
+rel l2 err (u1)  : 5.7855e-08 | (u2): 6.2735e-08 | (u): 6.0344e-08
+rel l2 err (p)   : 2.1370e-07
+abs l2 err (u1)  : 2.8926e-08 | (u2): 3.1367e-08 | (u): 3.0171e-08
+abs l2 err (p)   : 2.7062e-06
+rel h1 err (u1)  : 1.7759e-07 | (u2): 1.9552e-07
+interior res     : 1.5740e-06
+div(u) res       : 2.9999e-07
+cont jump [u]    : 1.5684e-07
+cont jump [p]    : 7.5230e-06
+traction jump    : 4.7292e-06
+max local PDE    : 3.1725e-04
+max local div(u) : 5.5424e-05
+max local BC     : 1.8853e-06
+max jump [u]     : 2.4221e-06
+max jump [p]     : 1.1711e-04
+max trac jump    : 9.4162e-05
+weight norm ||a||: 4.7402e+07 (u1: 1.8109e+07 | u2: 1.8715e+07 | p: 3.9608e+07)
+Error computation time: 0.559s
+Job done!
+
+N:16, test_8 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.017s
+Stage 1-2: time for generating local problems: 3.493s
+Detail 1-2: pre stage: 0.000s | parallel max: 0.953s
+Stage 2: time for local SVDs for additive Schwarz: 0.022s
+Detail 2: pre stage: 0.012s | parallel max: 0.001s
+Stage 3: time for assembling the coarse problem in DDELM: 0.006s
+Stage 4: time for solving the coarse problem by Cholesky: 0.000s | coarse size: 34
+Stage 5-1: time for preparing CG: 0.003s
+problem size: 3904
+approx cond: 1.3674e+01
+Stage 5-2: total time for Main CG: 0.160s
+Stage 6: time for computing the solution: 0.004s
+Detail 6: 6-1 (serial): 0.000s | 6-2 (serial): 0.000s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.000s
+Setup time: (serial|parallel): 0.031s | 0.022s
+Solve time: (serial|parallel): 0.164s | 0.160s
+Memory Peak: 1.454GiB
+cg_cond iters:    27 | residual: 5.0303e-08
+Total time: 3.706s
+rel l2 err (u1)  : 6.7011e-08 | (u2): 6.8450e-08 | (u): 6.7734e-08
+rel l2 err (p)   : 1.7945e-07
+abs l2 err (u1)  : 3.3504e-08 | (u2): 3.4224e-08 | (u): 3.3866e-08
+abs l2 err (p)   : 4.5450e-06
+rel h1 err (u1)  : 2.0066e-07 | (u2): 2.1499e-07
+interior res     : 6.8497e-06
+div(u) res       : 8.3225e-07
+cont jump [u]    : 1.6405e-07
+cont jump [p]    : 1.7800e-05
+traction jump    : 5.9328e-06
+max local PDE    : 1.3378e-03
+max local div(u) : 2.0324e-04
+max local BC     : 3.3115e-06
+max jump [u]     : 2.7725e-06
+max jump [p]     : 3.6581e-04
+max trac jump    : 1.5467e-04
+weight norm ||a||: 1.0328e+08 (u1: 5.5965e+07 | u2: 4.3294e+07 | p: 7.5234e+07)
+Error computation time: 1.054s
+Job done!
+
+N:64, test_16 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.027s
+Stage 1-2: time for generating local problems: 10.511s
+Detail 1-2: pre stage: 0.000s | parallel max: 0.929s
+Stage 2: time for local SVDs for additive Schwarz: 0.149s
+Detail 2: pre stage: 0.095s | parallel max: 0.007s
+Stage 3: time for assembling the coarse problem in DDELM: 0.027s
+Stage 4: time for solving the coarse problem by Cholesky: 0.000s | coarse size: 162
+Stage 5-1: time for preparing CG: 0.027s
+problem size: 18320
+approx cond: 3.8359e+01
+Stage 5-2: total time for Main CG: 0.981s
+Stage 6: time for computing the solution: 0.089s
+Detail 6: 6-1 (serial): 0.001s | 6-2 (serial): 0.000s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.012s
+Setup time: (serial|parallel): 0.203s | 0.156s
+Solve time: (serial|parallel): 1.069s | 0.994s
+Memory Peak: 2.219GiB
+cg_cond iters:    34 | residual: 1.5036e-07
+Total time: 11.812s
+rel l2 err (u1)  : 9.1660e-08 | (u2): 7.4863e-08 | (u): 8.3684e-08
+rel l2 err (p)   : 1.6779e-07
+abs l2 err (u1)  : 4.5828e-08 | (u2): 3.7430e-08 | (u): 4.1841e-08
+abs l2 err (p)   : 8.4993e-06
+rel h1 err (u1)  : 2.0507e-07 | (u2): 2.1309e-07
+interior res     : 3.0067e-05
+div(u) res       : 1.7200e-06
+cont jump [u]    : 1.7168e-07
+cont jump [p]    : 3.2742e-05
+traction jump    : 1.3118e-05
+max local PDE    : 7.6094e-03
+max local div(u) : 4.9831e-04
+max local BC     : 4.9448e-06
+max jump [u]     : 5.0406e-06
+max jump [p]     : 9.3741e-04
+max trac jump    : 5.5016e-04
+weight norm ||a||: 2.1446e+08 (u1: 1.1028e+08 | u2: 9.2135e+07 | p: 1.5919e+08)
+Error computation time: 3.254s
+Job done!
+
+N:256, test_32 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.059s
+Stage 1-2: time for generating local problems: 41.108s
+Detail 1-2: pre stage: 0.000s | parallel max: 0.944s
+Stage 2: time for local SVDs for additive Schwarz: 0.603s
+Detail 2: pre stage: 0.363s | parallel max: 0.027s
+Stage 3: time for assembling the coarse problem in DDELM: 0.112s
+Stage 4: time for solving the coarse problem by Cholesky: 0.001s | coarse size: 706
+Stage 5-1: time for preparing CG: 0.099s
+problem size: 78736
+approx cond: 1.7142e+02
+Stage 5-2: total time for Main CG: 7.319s
+Stage 6: time for computing the solution: 0.335s
+Detail 6: 6-1 (serial): 0.003s | 6-2 (serial): 0.001s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.008s
+Setup time: (serial|parallel): 0.816s | 0.603s
+Solve time: (serial|parallel): 7.653s | 7.330s
+Memory Peak: 5.957GiB
+cg_cond iters:    55 | residual: 2.5737e-07
+Total time: 49.650s
+rel l2 err (u1)  : 1.2225e-07 | (u2): 9.3722e-08 | (u): 1.0893e-07
+rel l2 err (p)   : 1.4810e-07
+abs l2 err (u1)  : 6.1125e-08 | (u2): 4.6859e-08 | (u): 5.4461e-08
+abs l2 err (p)   : 1.5004e-05
+rel h1 err (u1)  : 2.0762e-07 | (u2): 2.0761e-07
+interior res     : 1.2914e-04
+div(u) res       : 3.5381e-06
+cont jump [u]    : 1.8782e-07
+cont jump [p]    : 7.0711e-05
+traction jump    : 2.2830e-05
+max local PDE    : 7.8115e-02
+max local div(u) : 1.8102e-03
+max local BC     : 4.1095e-06
+max jump [u]     : 9.1308e-06
+max jump [p]     : 2.6233e-03
+max trac jump    : 1.1752e-03
+weight norm ||a||: 4.5849e+08 (u1: 2.2107e+08 | u2: 2.2018e+08 | p: 3.3595e+08)
+Error computation time: 13.148s
+Job done!
+
+N:1024, test_64 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.192s
+Stage 1-2: time for generating local problems: 161.820s
+Detail 1-2: pre stage: 0.001s | parallel max: 1.106s
+Stage 2: time for local SVDs for additive Schwarz: 3.137s
+Detail 2: pre stage: 2.228s | parallel max: 0.002s
+Stage 3: time for assembling the coarse problem in DDELM: 0.487s
+Stage 4: time for solving the coarse problem by Cholesky: 0.011s | coarse size: 2946
+Stage 5-1: time for preparing CG: 0.367s
+problem size: 325904
+approx cond: 7.3113e+02
+Stage 5-2: total time for Main CG: 60.330s
+Stage 6: time for computing the solution: 1.297s
+Detail 6: 6-1 (serial): 0.015s | 6-2 (serial): 0.005s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.010s
+Setup time: (serial|parallel): 4.002s | 3.095s
+Solve time: (serial|parallel): 61.627s | 60.360s
+Memory Peak: 31.194GiB
+cg_cond iters:   102 | residual: 5.8857e-07
+Total time: 227.647s
+rel l2 err (u1)  : 3.1837e-07 | (u2): 3.0668e-07 | (u): 3.1258e-07
+rel l2 err (p)   : 1.4484e-07
+abs l2 err (u1)  : 1.5918e-07 | (u2): 1.5334e-07 | (u): 1.5629e-07
+abs l2 err (p)   : 2.9348e-05
+rel h1 err (u1)  : 2.0999e-07 | (u2): 2.0797e-07
+interior res     : 5.3723e-04
+div(u) res       : 7.4954e-06
+cont jump [u]    : 2.0044e-07
+cont jump [p]    : 1.4477e-04
+traction jump    : 4.5673e-05
+max local PDE    : 3.1316e-01
+max local div(u) : 3.6600e-03
+max local BC     : 6.2287e-06
+max jump [u]     : 1.5988e-05
+max jump [p]     : 5.6368e-03
+max trac jump    : 2.3217e-03
+weight norm ||a||: 9.9491e+08 (u1: 5.0787e+08 | u2: 4.8392e+08 | p: 7.0551e+08)
+Error computation time: 57.733s
+Job done!
+
+N:4096, test_128 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.745s
+Stage 1-2: time for generating local problems: 634.229s
+Detail 1-2: pre stage: 0.004s | parallel max: 1.120s
+Stage 2: time for local SVDs for additive Schwarz: 10.441s
+Detail 2: pre stage: 6.496s | parallel max: 0.283s
+Stage 3: time for assembling the coarse problem in DDELM: 1.912s
+Stage 4: time for solving the coarse problem by Cholesky: 0.331s | coarse size: 12034
+Stage 5-1: time for preparing CG: 1.221s
+problem size: 1325584
+approx cond: 2.9591e+03
+Stage 5-2: total time for Main CG: 402.090s
+Stage 6: time for computing the solution: 6.187s
+Detail 6: 6-1 (serial): 0.220s | 6-2 (serial): 0.045s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.036s
+Setup time: (serial|parallel): 13.904s | 10.243s
+Solve time: (serial|parallel): 408.278s | 402.392s
+Memory Peak: 83.500GiB
+cg_cond iters:   166 | residual: 1.2853e-06
+Total time: 1057.176s
+rel l2 err (u1)  : 2.5012e-06 | (u2): 1.7432e-06 | (u): 2.1558e-06
+rel l2 err (p)   : 3.7294e-07
+abs l2 err (u1)  : 1.2506e-06 | (u2): 8.7159e-07 | (u): 1.0779e-06
+abs l2 err (p)   : 1.5113e-04
+rel h1 err (u1)  : 2.0797e-07 | (u2): 2.0661e-07
+interior res     : 2.0998e-03
+div(u) res       : 1.4624e-05
+cont jump [u]    : 1.9463e-07
+cont jump [p]    : 2.8572e-04
+traction jump    : 8.6571e-05
+max local PDE    : 1.4231e+00
+max local div(u) : 8.9121e-03
+max local BC     : 8.5441e-06
+max jump [u]     : 1.5839e-05
+max jump [p]     : 1.5936e-02
+max trac jump    : 6.1628e-03
+weight norm ||a||: 1.9174e+09 (u1: 9.8111e+08 | u2: 9.3477e+08 | p: 1.3565e+09)
+Error computation time: 253.222s
+Job done!
+
+
+DDELM
+
+N:4, test_4 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.015s
+Stage 1-2: time for generating local problems: 1.430s
+Detail 1-2: pre stage: 0.000s | parallel max: 1.011s
+Stage 2: time for DDELM stage 2: 0.001s
+Detail 2: pre stage: 0.000s | parallel max: 0.000s | post stage: 0.001s
+Stage 3: time for solving the primal problem by Cholesky: 0.000s | primal? size: 6
+Stage 4: time for DDELM stage 4: 0.009s
+Detail 4: pre stage: 0.002s | parallel max: 0.002s
+problem size: 324
+approx cond: 1.0404e+03
+Stage 5: total time for Main CG: 0.076s
+Stage 6: time for computing the solution: 0.001s
+Detail 6: 6-1 (serial): 0.000s | 6-2 (serial): 0.000s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s
+Setup time: (serial|parallel): 0.010s | 0.005s
+Solve time: (serial|parallel): 0.076s | 0.076s
+Memory Peak: 1.323GiB
+cg_cond iters:    67 | residual: 1.7247e-07
+Total time: 1.532s
+rel l2 err (u1)  : 2.1556e-07 | (u2): 2.1067e-07 | (u): 2.1313e-07
+rel l2 err (p)   : 5.0760e-07
+abs l2 err (u1)  : 1.0778e-07 | (u2): 1.0533e-07 | (u): 1.0656e-07
+abs l2 err (p)   : 6.4282e-06
+rel h1 err (u1)  : 6.1112e-07 | (u2): 6.3265e-07
+interior res     : 3.2145e-06
+div(u) res       : 7.1064e-07
+cont jump [u]    : 5.7227e-07
+cont jump [p]    : 1.9241e-05
+traction jump    : 1.9977e-05
+max local PDE    : 5.7362e-04
+max local div(u) : 1.3071e-04
+max local BC     : 8.3284e-06
+max jump [u]     : 7.3472e-06
+max jump [p]     : 2.7875e-04
+max trac jump    : 3.3308e-04
+weight norm ||a||: 7.6208e+05 (u1: 4.3127e+05 | u2: 4.9056e+05 | p: 3.9258e+05)
+Error computation time: 0.531s
+Job done!
+
+N:16, test_8 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.006s
+Stage 1-2: time for generating local problems: 3.392s
+Detail 1-2: pre stage: 0.000s | parallel max: 0.929s
+Stage 2: time for DDELM stage 2: 0.002s
+Detail 2: pre stage: 0.000s | parallel max: 0.000s | post stage: 0.002s
+Stage 3: time for solving the primal problem by Cholesky: 0.000s | primal? size: 34
+Stage 4: time for DDELM stage 4: 0.061s
+Detail 4: pre stage: 0.007s | parallel max: 0.005s
+problem size: 1960
+approx cond: 2.6529e+03
+Stage 5: total time for Main CG: 1.174s
+Stage 6: time for computing the solution: 0.003s
+Detail 6: 6-1 (serial): 0.000s | 6-2 (serial): 0.000s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s
+Setup time: (serial|parallel): 0.063s | 0.014s
+Solve time: (serial|parallel): 1.177s | 1.175s
+Memory Peak: 1.804GiB
+cg_cond iters:   211 | residual: 4.2653e-07
+Total time: 4.639s
+rel l2 err (u1)  : 3.2791e-07 | (u2): 3.5516e-07 | (u): 3.4181e-07
+rel l2 err (p)   : 5.7426e-07
+abs l2 err (u1)  : 1.6395e-07 | (u2): 1.7757e-07 | (u): 1.7090e-07
+abs l2 err (p)   : 1.4545e-05
+rel h1 err (u1)  : 7.2175e-07 | (u2): 7.0431e-07
+interior res     : 1.2559e-05
+div(u) res       : 1.5369e-06
+cont jump [u]    : 6.7956e-07
+cont jump [p]    : 4.2249e-05
+traction jump    : 3.6110e-05
+max local PDE    : 3.0117e-03
+max local div(u) : 4.3438e-04
+max local BC     : 9.8382e-06
+max jump [u]     : 1.5233e-05
+max jump [p]     : 8.9525e-04
+max trac jump    : 7.6372e-04
+weight norm ||a||: 1.5767e+06 (u1: 8.7555e+05 | u2: 1.0200e+06 | p: 8.2403e+05)
+Error computation time: 1.047s
+Job done!
+
+N:64, test_16 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.026s
+Stage 1-2: time for generating local problems: 10.927s
+Detail 1-2: pre stage: 0.000s | parallel max: 0.940s
+Stage 2: time for DDELM stage 2: 0.009s
+Detail 2: pre stage: 0.000s | parallel max: 0.000s | post stage: 0.009s
+Stage 3: time for solving the primal problem by Cholesky: 0.001s | primal? size: 162
+Stage 4: time for DDELM stage 4: 0.361s
+Detail 4: pre stage: 0.052s | parallel max: 0.007s
+problem size: 9192
+approx cond: 1.9634e+04
+Stage 5: total time for Main CG: 9.938s
+Stage 6: time for computing the solution: 0.142s
+Detail 6: 6-1 (serial): 0.004s | 6-2 (serial): 0.001s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.013s
+Setup time: (serial|parallel): 0.370s | 0.068s
+Solve time: (serial|parallel): 10.081s | 9.957s
+Memory Peak: 3.874GiB
+cg_cond iters:   490 | residual: 6.5481e-07
+Total time: 21.406s
+rel l2 err (u1)  : 8.0740e-07 | (u2): 7.3833e-07 | (u): 7.7364e-07
+rel l2 err (p)   : 5.7228e-07
+abs l2 err (u1)  : 4.0369e-07 | (u2): 3.6916e-07 | (u): 3.8681e-07
+abs l2 err (p)   : 2.8989e-05
+rel h1 err (u1)  : 7.8800e-07 | (u2): 8.1822e-07
+interior res     : 5.8368e-05
+div(u) res       : 3.5801e-06
+cont jump [u]    : 7.4549e-07
+cont jump [p]    : 1.0881e-04
+traction jump    : 9.0440e-05
+max local PDE    : 1.3253e-02
+max local div(u) : 1.0238e-03
+max local BC     : 1.1952e-05
+max jump [u]     : 2.4389e-05
+max jump [p]     : 4.0728e-03
+max trac jump    : 2.4138e-03
+weight norm ||a||: 3.4039e+06 (u1: 2.0040e+06 | u2: 2.0004e+06 | p: 1.8892e+06)
+Error computation time: 2.932s
+Job done!
+
+N:256, test_32 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.060s
+Stage 1-2: time for generating local problems: 39.507s
+Detail 1-2: pre stage: 0.000s | parallel max: 0.925s
+Stage 2: time for DDELM stage 2: 0.066s
+Detail 2: pre stage: 0.000s | parallel max: 0.000s | post stage: 0.066s
+Stage 3: time for solving the primal problem by Cholesky: 0.002s | primal? size: 706
+Stage 4: time for DDELM stage 4: 1.623s
+Detail 4: pre stage: 0.248s | parallel max: 0.009s
+problem size: 39496
+approx cond: 2.3676e+05
+Stage 5: total time for Main CG: 112.168s
+Stage 6: time for computing the solution: 0.311s
+Detail 6: 6-1 (serial): 0.009s | 6-2 (serial): 0.005s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.008s
+Setup time: (serial|parallel): 1.691s | 0.325s
+Solve time: (serial|parallel): 112.479s | 112.191s
+Memory Peak: 14.673GiB
+cg_cond iters:  1139 | residual: 1.4395e-06
+Total time: 153.739s
+rel l2 err (u1)  : 1.1980e-06 | (u2): 1.5124e-06 | (u): 1.3643e-06
+rel l2 err (p)   : 5.8144e-07
+abs l2 err (u1)  : 5.9899e-07 | (u2): 7.5616e-07 | (u): 6.8212e-07
+abs l2 err (p)   : 5.8905e-05
+rel h1 err (u1)  : 8.5270e-07 | (u2): 8.4337e-07
+interior res     : 2.4321e-04
+div(u) res       : 7.5731e-06
+cont jump [u]    : 7.7522e-07
+cont jump [p]    : 2.2683e-04
+traction jump    : 1.7514e-04
+max local PDE    : 1.0560e-01
+max local div(u) : 3.6179e-03
+max local BC     : 1.4718e-05
+max jump [u]     : 2.4118e-05
+max jump [p]     : 7.6113e-03
+max trac jump    : 5.8630e-03
+weight norm ||a||: 6.7617e+06 (u1: 3.9941e+06 | u2: 3.8475e+06 | p: 3.8684e+06)
+Error computation time: 12.642s
+Job done!
+
+N:1024, test_64 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.191s
+Stage 1-2: time for generating local problems: 161.268s
+Detail 1-2: pre stage: 0.001s | parallel max: 1.111s
+Stage 2: time for DDELM stage 2: 1.898s
+Detail 2: pre stage: 0.000s | parallel max: 0.000s | post stage: 1.898s
+Stage 3: time for solving the primal problem by Cholesky: 0.011s | primal? size: 2946
+Stage 4: time for DDELM stage 4: 6.788s
+Detail 4: pre stage: 0.825s | parallel max: 0.010s
+problem size: 163464
+approx cond: 2.9077e+06
+Stage 5: total time for Main CG: 1448.911s
+Stage 6: time for computing the solution: 1.296s
+Detail 6: 6-1 (serial): 0.066s | 6-2 (serial): 0.025s | 6-3 (parallel max): 0.007s | 6-4 (parallel max): 0.011s
+Setup time: (serial|parallel): 8.698s | 2.745s
+Solve time: (serial|parallel): 1450.208s | 1449.020s
+Memory Peak: 56.255GiB
+cg_cond iters:  3221 | residual: 3.2559e-06
+Total time: 1620.372s
+rel l2 err (u1)  : 1.8415e-06 | (u2): 1.6651e-06 | (u): 1.7555e-06
+rel l2 err (p)   : 6.0624e-07
+abs l2 err (u1)  : 9.2074e-07 | (u2): 8.3254e-07 | (u): 8.7775e-07
+abs l2 err (p)   : 1.2284e-04
+rel h1 err (u1)  : 9.3486e-07 | (u2): 9.3376e-07
+interior res     : 1.0503e-03
+div(u) res       : 1.6360e-05
+cont jump [u]    : 8.6133e-07
+cont jump [p]    : 4.8761e-04
+traction jump    : 3.8843e-04
+max local PDE    : 4.5967e-01
+max local div(u) : 7.7325e-03
+max local BC     : 2.0587e-05
+max jump [u]     : 4.3387e-05
+max jump [p]     : 1.8100e-02
+max trac jump    : 2.0716e-02
+weight norm ||a||: 1.4428e+07 (u1: 8.5083e+06 | u2: 8.3765e+06 | p: 8.0993e+06)
+Error computation time: 55.259s
+Job done!
+
+N:4096, test_128 
+l: 2.00 | foam: 1.0000
+Stage 1-1: time for itialization: 0.724s
+Stage 1-2: time for generating local problems: 646.456s
+Detail 1-2: pre stage: 0.004s | parallel max: 1.093s
+Stage 2: time for DDELM stage 2: 192.701s
+Detail 2: pre stage: 0.000s | parallel max: 0.000s | post stage: 192.700s
+Stage 3: time for solving the primal problem by Cholesky: 0.356s | primal? size: 12034
+Stage 4: time for DDELM stage 4: 29.919s
+Detail 4: pre stage: 4.216s | parallel max: 0.128s
+problem size: 664840
+approx cond: 7.6347e+06
+Stage 5: total time for Main CG: 8143.728s
+Stage 6: time for computing the solution: 5.620s
+Detail 6: 6-1 (serial): 0.507s | 6-2 (serial): 0.133s | 6-3 (parallel max): 0.057s | 6-4 (parallel max): 0.183s
+Setup time: (serial|parallel): 222.976s | 197.400s
+Solve time: (serial|parallel): 8149.348s | 8144.607s
+Memory Peak: 225.100GiB
+cg_cond iters:  4000 | residual: 7.7671e-04
+Total time: 9019.536s
+rel l2 err (u1)  : 3.9707e-05 | (u2): 3.9106e-05 | (u): 3.9408e-05
+rel l2 err (p)   : 3.1321e-06
+abs l2 err (u1)  : 1.9853e-05 | (u2): 1.9552e-05 | (u): 1.9703e-05
+abs l2 err (p)   : 1.2693e-03
+rel h1 err (u1)  : 1.2572e-06 | (u2): 1.2542e-06
+interior res     : 4.1833e-03
+div(u) res       : 3.2859e-05
+cont jump [u]    : 8.6182e-07
+cont jump [p]    : 9.9512e-04
+traction jump    : 7.8464e-04
+max local PDE    : 2.5096e+00
+max local div(u) : 2.1653e-02
+max local BC     : 2.3678e-05
+max jump [u]     : 3.9704e-05
+max jump [p]     : 4.7076e-02
+max trac jump    : 3.4559e-02
+weight norm ||a||: 2.8968e+07 (u1: 1.7029e+07 | u2: 1.6908e+07 | p: 1.6227e+07)
+Error computation time: 302.644s
+Job done!
+

@@ -1,0 +1,74 @@
+Seed: 1234567
+
+Poisson
+
+Overlapping
+
+LSQR, Overlapping
+
+hein_5, N: 64 
+solver: lsqr (overlap_w=2.90, hard_bc=True) | sigma: 1.0e-11
+Stage 1-1: time for initialization: 0.024s
+Unpreconditioned LSQR (use_rrqr=False, total cols 51264)
+Stage 1-2 & 2: time for local blocks & RRQR: 18.977s
+Detail 1-2 & 2: pre stage: 0.176s | parallel max: 1.068s
+Stage 3: time for preparing LSQR operators: 0.000s
+problem size (reduced cols): 51264 (from 51264)
+approx cond: 6.4732e+05
+Stage 4: total time for Main LSQR: 358.800s
+Stage 5: time for triangular back-substitution: 0.000s (parallel max: 0.000s)
+Setup time: (serial|parallel): 18.977s | 1.244s
+Solve time: (serial|parallel): 358.801s | 358.800s
+Memory Peak: 14.257GiB
+lsqr (lsqr) iters:  4000 | residual: 2.0218e+03
+Total time: 377.843s (360.069s)
+rel l2 error    : 1.5533e+00
+abs l2 error    : 3.4698e-01
+rel h1 error    : 8.8331e-01
+interior res    : 2.0275e+03
+cont res        : 0.0000e+00
+flux res        : 0.0000e+00
+max local PDE   : 2.6175e+05
+max local BC    : 0.0000e+00
+max cont jump   : 0.0000e+00
+max flux jump   : 0.0000e+00
+weight norm ||a||: 8.3697e+03
+Error computation time: 63.845s
+Job done!
+
+
+Non-overlapping
+
+LSQR, Nonoverlapping
+
+hein_5, N: 64 
+solver: lsqr (nonoverlap) | sigma: 1.0e-11
+Stage 1-1: time for initialization: 0.027s
+Stage 1-2: time for getting meshes : 0.002s
+Unpreconditioned LSQR (nonoverlap, total cols 51200)
+Stage 1-2 & 2: time for local blocks & RRQR: 1.826s
+Detail 1-2 & 2: pre stage: 0.017s | parallel max: 0.911s
+Stage 3: time for preparing LSQR operators: 0.000s
+problem size (reduced cols): 51200 (from 51200)
+approx cond: 1.4556e+05
+Stage 4: total time for Main LSQR: 69.177s
+Stage 5: time for triangular back-substitution: 0.000s (parallel max: 0.000s)
+Setup time: (serial|parallel): 1.826s | 0.927s
+Solve time: (serial|parallel): 69.178s | 69.177s
+Memory Peak: 2.746GiB
+lsqr (lsqr) iters:  4000 | residual: 2.2331e+02
+Total time: 71.037s (70.134s)
+rel l2 error    : 2.8125e+00
+abs l2 error    : 6.2597e-01
+rel h1 error    : 6.5520e-01
+interior res    : 8.0755e+00
+cont res        : 3.1525e-01
+flux res        : 1.5847e+01
+max local PDE   : 1.6787e+03
+max local BC    : 7.4491e+00
+max cont jump   : 7.1396e+00
+max flux jump   : 3.6026e+02
+weight norm ||a||: 1.8009e+02
+Error computation time: 4.193s
+Job done!
+

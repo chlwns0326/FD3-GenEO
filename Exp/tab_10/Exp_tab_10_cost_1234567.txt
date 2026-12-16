@@ -1,0 +1,255 @@
+Seed: 1234567
+
+Poisson
+
+RRQR+LSQR
+
+Overlapping
+
+hein_3, N: 4 
+solver: rrqr (overlap_w=2.90, hard_bc=True) | sigma: 1.0e-11
+Stage 1-1: time for initialization: 0.015s
+RRQR dropped 91.1% columns (sigma=1.0e-11, kept 285/3204)
+Stage 1-2 & 2: time for local blocks & RRQR: 4.040s
+Detail 1-2 & 2: pre stage: 0.021s | parallel max: 1.622s
+Stage 3: time for preparing LSQR operators: 0.000s
+problem size (reduced cols): 285 (from 3204)
+approx cond: 3.0452e+05
+Stage 4: total time for Main LSQR: 0.556s
+Stage 5: time for triangular back-substitution: 0.000s (parallel max: 0.000s)
+Setup time: (serial|parallel): 4.040s | 1.643s
+Solve time: (serial|parallel): 0.556s | 0.556s
+Memory Peak: 2.679GiB
+lsqr (rrqr) iters:   820 | residual: 1.6597e+02
+Total time: 4.617s (2.214s)
+rel l2 error    : 4.5731e-01
+abs l2 error    : 1.3150e-01
+rel h1 error    : 6.7362e-01
+interior res    : 1.6623e+02
+cont res        : 0.0000e+00
+flux res        : 0.0000e+00
+max local PDE   : 2.1804e+04
+max local BC    : 0.0000e+00
+max cont jump   : 0.0000e+00
+max flux jump   : 0.0000e+00
+weight norm ||a||: 1.4434e+14
+Error computation time: 2.958s
+Job done!
+
+hein_4, N: 16 
+solver: rrqr (overlap_w=2.90, hard_bc=True) | sigma: 1.0e-11
+Stage 1-1: time for initialization: 0.017s
+RRQR dropped 87.2% columns (sigma=1.0e-11, kept 1643/12816)
+Stage 1-2 & 2: time for local blocks & RRQR: 21.316s
+Detail 1-2 & 2: pre stage: 0.049s | parallel max: 2.066s
+Stage 3: time for preparing LSQR operators: 0.000s
+problem size (reduced cols): 1643 (from 12816)
+approx cond: 1.8760e+05
+Stage 4: total time for Main LSQR: 17.670s
+Stage 5: time for triangular back-substitution: 0.001s (parallel max: 0.000s)
+Setup time: (serial|parallel): 21.316s | 2.115s
+Solve time: (serial|parallel): 17.672s | 17.671s
+Memory Peak: 6.394GiB
+lsqr (rrqr) iters:  4000 | residual: 9.5303e+01
+Total time: 39.013s (19.803s)
+rel l2 error    : 5.1433e-02
+abs l2 error    : 1.2833e-02
+rel h1 error    : 9.4927e-02
+interior res    : 9.4642e+01
+cont res        : 0.0000e+00
+flux res        : 0.0000e+00
+max local PDE   : 1.4752e+04
+max local BC    : 0.0000e+00
+max cont jump   : 0.0000e+00
+max flux jump   : 0.0000e+00
+weight norm ||a||: 1.7893e+14
+Error computation time: 14.374s
+Job done!
+
+hein_5, N: 64 
+solver: rrqr (overlap_w=2.90, hard_bc=True) | sigma: 1.0e-11
+Stage 1-1: time for initialization: 0.025s
+RRQR dropped 84.9% columns (sigma=1.0e-11, kept 7742/51264)
+Stage 1-2 & 2: time for local blocks & RRQR: 94.572s
+Detail 1-2 & 2: pre stage: 0.184s | parallel max: 2.191s
+Stage 3: time for preparing LSQR operators: 0.000s
+problem size (reduced cols): 7742 (from 51264)
+approx cond: 1.6486e+05
+Stage 4: total time for Main LSQR: 101.469s
+Stage 5: time for triangular back-substitution: 0.006s (parallel max: 0.001s)
+Setup time: (serial|parallel): 94.572s | 2.374s
+Solve time: (serial|parallel): 101.475s | 101.470s
+Memory Peak: 7.765GiB
+lsqr (rrqr) iters:  4000 | residual: 9.8696e+01
+Total time: 196.089s (103.869s)
+rel l2 error    : 2.5227e-02
+abs l2 error    : 5.6355e-03
+rel h1 error    : 2.6910e-02
+interior res    : 9.8252e+01
+cont res        : 0.0000e+00
+flux res        : 0.0000e+00
+max local PDE   : 1.6242e+04
+max local BC    : 0.0000e+00
+max cont jump   : 0.0000e+00
+max flux jump   : 0.0000e+00
+weight norm ||a||: 7.9888e+13
+Error computation time: 58.495s
+Job done!
+
+hein_6, N: 256 
+solver: rrqr (overlap_w=2.90, hard_bc=True) | sigma: 1.0e-11
+Stage 1-1: time for initialization: 0.053s
+RRQR dropped 83.8% columns (sigma=1.0e-11, kept 33258/205056)
+Stage 1-2 & 2: time for local blocks & RRQR: 399.614s
+Detail 1-2 & 2: pre stage: 0.715s | parallel max: 1.998s
+Stage 3: time for preparing LSQR operators: 0.000s
+problem size (reduced cols): 33258 (from 205056)
+approx cond: 1.5874e+05
+Stage 4: total time for Main LSQR: 473.826s
+Stage 5: time for triangular back-substitution: 0.020s (parallel max: 0.000s)
+Setup time: (serial|parallel): 399.614s | 2.713s
+Solve time: (serial|parallel): 473.846s | 473.826s
+Memory Peak: 13.050GiB
+lsqr (rrqr) iters:  4000 | residual: 1.6844e+02
+Total time: 873.565s (476.592s)
+rel l2 error    : 3.0219e-02
+abs l2 error    : 6.1655e-03
+rel h1 error    : 1.2820e-02
+interior res    : 1.6766e+02
+cont res        : 0.0000e+00
+flux res        : 0.0000e+00
+max local PDE   : 2.9364e+04
+max local BC    : 0.0000e+00
+max cont jump   : 0.0000e+00
+max flux jump   : 0.0000e+00
+weight norm ||a||: 6.3559e+13
+Error computation time: 268.635s
+Job done!
+
+
+Non-overlapping
+
+hein_3, N: 4 
+solver: rrqr (nonoverlap) | sigma: 1.0e-11
+Stage 1-1: time for initialization: 0.016s
+Stage 1-2: time for getting meshes : 0.002s
+RRQR (nonoverlap) dropped 36.6% columns (sigma=1.0e-11, kept 2028/3200)
+Stage 1-2 & 2: time for local blocks & RRQR: 1.688s
+Detail 1-2 & 2: pre stage: 0.000s | parallel max: 1.101s
+Stage 3: time for preparing LSQR operators: 0.000s
+problem size (reduced cols): 2028 (from 3200)
+approx cond: 2.1414e+02
+Stage 4: total time for Main LSQR: 0.077s
+Stage 5: time for triangular back-substitution: 0.001s (parallel max: 0.000s)
+Setup time: (serial|parallel): 1.688s | 1.101s
+Solve time: (serial|parallel): 0.078s | 0.077s
+Memory Peak: 1.161GiB
+lsqr (rrqr) iters:    96 | residual: 4.0052e-04
+Total time: 1.784s (1.196s)
+rel l2 error    : 2.1202e-06
+abs l2 error    : 6.0732e-07
+rel h1 error    : 6.8015e-06
+interior res    : 2.0275e-05
+cont res        : 2.9105e-06
+flux res        : 6.6169e-05
+max local PDE   : 4.0924e-03
+max local BC    : 7.0198e-05
+max cont jump   : 4.5767e-05
+max flux jump   : 1.4045e-03
+weight norm ||a||: 2.3488e+04
+Error computation time: 0.534s
+Job done!
+
+hein_4, N: 16 
+solver: rrqr (nonoverlap) | sigma: 1.0e-11
+Stage 1-1: time for initialization: 0.018s
+Stage 1-2: time for getting meshes : 0.002s
+RRQR (nonoverlap) dropped 36.4% columns (sigma=1.0e-11, kept 8147/12800)
+Stage 1-2 & 2: time for local blocks & RRQR: 3.820s
+Detail 1-2 & 2: pre stage: 0.009s | parallel max: 1.001s
+Stage 3: time for preparing LSQR operators: 0.000s
+problem size (reduced cols): 8147 (from 12800)
+approx cond: 2.2770e+02
+Stage 4: total time for Main LSQR: 0.389s
+Stage 5: time for triangular back-substitution: 0.002s (parallel max: 0.000s)
+Setup time: (serial|parallel): 3.820s | 1.011s
+Solve time: (serial|parallel): 0.391s | 0.389s
+Memory Peak: 1.781GiB
+lsqr (rrqr) iters:    90 | residual: 4.0912e-04
+Total time: 4.232s (1.421s)
+rel l2 error    : 1.2330e-06
+abs l2 error    : 3.0646e-07
+rel h1 error    : 4.8096e-06
+interior res    : 4.3621e-05
+cont res        : 1.5702e-06
+flux res        : 5.9636e-05
+max local PDE   : 1.1323e-02
+max local BC    : 3.6882e-05
+max cont jump   : 3.1833e-05
+max flux jump   : 2.6492e-03
+weight norm ||a||: 2.7081e+04
+Error computation time: 1.620s
+Job done!
+
+hein_5, N: 64 
+solver: rrqr (nonoverlap) | sigma: 1.0e-11
+Stage 1-1: time for initialization: 0.027s
+Stage 1-2: time for getting meshes : 0.002s
+RRQR (nonoverlap) dropped 36.4% columns (sigma=1.0e-11, kept 32584/51200)
+Stage 1-2 & 2: time for local blocks & RRQR: 14.183s
+Detail 1-2 & 2: pre stage: 0.009s | parallel max: 1.010s
+Stage 3: time for preparing LSQR operators: 0.000s
+problem size (reduced cols): 32584 (from 51200)
+approx cond: 2.0326e+02
+Stage 4: total time for Main LSQR: 1.171s
+Stage 5: time for triangular back-substitution: 0.012s (parallel max: 0.001s)
+Setup time: (serial|parallel): 14.183s | 1.020s
+Solve time: (serial|parallel): 1.184s | 1.173s
+Memory Peak: 3.889GiB
+lsqr (rrqr) iters:    78 | residual: 6.1432e-04
+Total time: 15.398s (2.222s)
+rel l2 error    : 5.0598e-06
+abs l2 error    : 1.1262e-06
+rel h1 error    : 4.8472e-06
+interior res    : 1.3734e-04
+cont res        : 1.3060e-06
+flux res        : 6.9012e-05
+max local PDE   : 3.6334e-02
+max local BC    : 2.8819e-05
+max cont jump   : 3.2425e-05
+max flux jump   : 4.1818e-03
+weight norm ||a||: 4.0454e+04
+Error computation time: 4.146s
+Job done!
+
+hein_6, N: 256 
+solver: rrqr (nonoverlap) | sigma: 1.0e-11
+Stage 1-1: time for initialization: 0.064s
+Stage 1-2: time for getting meshes : 0.002s
+RRQR (nonoverlap) dropped 36.4% columns (sigma=1.0e-11, kept 130236/204800)
+Stage 1-2 & 2: time for local blocks & RRQR: 51.294s
+Detail 1-2 & 2: pre stage: 0.011s | parallel max: 1.025s
+Stage 3: time for preparing LSQR operators: 0.000s
+problem size (reduced cols): 130236 (from 204800)
+approx cond: 5.6498e+02
+Stage 4: total time for Main LSQR: 6.179s
+Stage 5: time for triangular back-substitution: 0.071s (parallel max: 0.002s)
+Setup time: (serial|parallel): 51.294s | 1.036s
+Solve time: (serial|parallel): 6.250s | 6.181s
+Memory Peak: 12.667GiB
+lsqr (rrqr) iters:   102 | residual: 1.1553e-03
+Total time: 57.612s (7.283s)
+rel l2 error    : 6.6521e-05
+abs l2 error    : 1.3526e-05
+rel h1 error    : 1.0527e-05
+interior res    : 5.0172e-04
+cont res        : 1.7513e-06
+flux res        : 1.5559e-04
+max local PDE   : 2.1618e-01
+max local BC    : 4.4802e-05
+max cont jump   : 5.5918e-05
+max flux jump   : 7.0259e-03
+weight norm ||a||: 7.4434e+04
+Error computation time: 15.038s
+Job done!
+

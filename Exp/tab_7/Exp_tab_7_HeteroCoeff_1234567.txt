@@ -1,0 +1,379 @@
+Seed: 1234567
+
+Poisson
+
+FD3-Red
+
+N:4, hetero_16 
+l: 3.54 | foam: 1.0000
+Stage 1-1: time for initialization: 0.096s
+Stage 1-2: time for generating local problems: 1.367s
+Detail 1-2: pre stage: 0.000s | parallel max: 1.019s
+Stage 2: time for local SVDs for additive Schwarz: 0.003s
+Detail 2: pre stage: 0.002s | parallel max: 0.000s
+Stage 3: time for solving generalized eigvalue problems: 0.012s
+Detail 3: pre stage: 0.000s | parallel max: 0.008s | post stage: 0.000s
+Stage 4-1: time for assembling the coarse problem: 0.001s
+Stage 4-2: time for solving the coarse problem by Cholesky: 0.000s | coarse size: 0
+Stage 5-1: time for preparing CG: 0.000s
+problem size: 480
+approx cond: 1.5720e+00
+Stage 5-2: total time for Main CG: 0.008s
+Stage 6: time for computing the solution: 0.001s
+Detail 6: 6-1 (serial): 0.000s | 6-2 (serial): 0.000s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.000s
+Setup time: (serial|parallel): 0.016s | 0.012s
+Solve time: (serial|parallel): 0.009s | 0.009s
+Memory Peak: 1.542GiB
+cg_cond iters:     8 | residual: 3.5868e-09
+Total time: 1.625s
+rel l2 error    : 9.2462e-01
+abs l2 error    : 4.3282e-03
+rel h1 error    : 1.4219e+00
+interior res    : 8.4959e+00
+cont res        : 4.8575e-03
+flux res        : 2.2734e+01
+max local PDE   : 5.0424e+02
+max local BC    : 4.6351e-02
+max cont jump   : 4.1082e-02
+max flux jump   : 2.3022e+02
+weight norm ||a||: 1.2218e+10
+rel backward err: 8.6111e-01
+Error computation time: 0.249s
+Job done!
+
+N:16, hetero_16 
+l: 3.54 | foam: 1.0000
+Stage 1-1: time for initialization: 0.088s
+Stage 1-2: time for generating local problems: 2.821s
+Detail 1-2: pre stage: 0.000s | parallel max: 0.983s
+Stage 2: time for local SVDs for additive Schwarz: 0.018s
+Detail 2: pre stage: 0.008s | parallel max: 0.000s
+Stage 3: time for solving generalized eigvalue problems: 0.067s
+Detail 3: pre stage: 0.000s | parallel max: 0.012s | post stage: 0.000s
+Stage 4-1: time for assembling the coarse problem: 0.005s
+Stage 4-2: time for solving the coarse problem by Cholesky: 0.000s | coarse size: 2
+Stage 5-1: time for preparing CG: 0.003s
+problem size: 2904
+approx cond: 2.3084e+00
+Stage 5-2: total time for Main CG: 0.058s
+Stage 6: time for computing the solution: 0.004s
+Detail 6: 6-1 (serial): 0.000s | 6-2 (serial): 0.000s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.000s
+Setup time: (serial|parallel): 0.092s | 0.029s
+Solve time: (serial|parallel): 0.062s | 0.058s
+Memory Peak: 2.390GiB
+cg_cond iters:    11 | residual: 3.9399e-09
+Total time: 3.577s
+rel l2 error    : 1.0445e+00
+abs l2 error    : 4.8877e-03
+rel h1 error    : 1.5864e+00
+interior res    : 3.7667e+00
+cont res        : 2.1914e-03
+flux res        : 1.0980e+01
+max local PDE   : 3.8980e+02
+max local BC    : 2.1558e-02
+max cont jump   : 2.8815e-02
+max flux jump   : 1.4313e+02
+weight norm ||a||: 1.0163e+10
+rel backward err: 3.8277e-01
+Error computation time: 0.828s
+Job done!
+
+N:64, hetero_16 
+l: 3.54 | foam: 1.0000
+Stage 1-1: time for initialization: 0.098s
+Stage 1-2: time for generating local problems: 8.186s
+Detail 1-2: pre stage: 0.000s | parallel max: 0.939s
+Stage 2: time for local SVDs for additive Schwarz: 0.135s
+Detail 2: pre stage: 0.054s | parallel max: 0.001s
+Stage 3: time for solving generalized eigvalue problems: 0.335s
+Detail 3: pre stage: 0.001s | parallel max: 0.014s | post stage: 0.000s
+Stage 4-1: time for assembling the coarse problem: 0.019s
+Stage 4-2: time for solving the coarse problem by Cholesky: 0.000s | coarse size: 18
+Stage 5-1: time for preparing CG: 0.021s
+problem size: 13608
+approx cond: 5.3887e+02
+Stage 5-2: total time for Main CG: 3.401s
+Stage 6: time for computing the solution: 0.082s
+Detail 6: 6-1 (serial): 0.001s | 6-2 (serial): 0.000s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.005s
+Setup time: (serial|parallel): 0.510s | 0.110s
+Solve time: (serial|parallel): 3.483s | 3.407s
+Memory Peak: 5.853GiB
+cg_cond iters:   184 | residual: 1.1622e-09
+Total time: 14.835s
+rel l2 error    : 3.1428e-01
+abs l2 error    : 1.4706e-03
+rel h1 error    : 1.7549e+00
+interior res    : 3.4333e-02
+cont res        : 2.7532e-03
+flux res        : 1.1087e-01
+max local PDE   : 5.0984e+00
+max local BC    : 1.3827e-02
+max cont jump   : 4.7038e-02
+max flux jump   : 1.8723e+00
+weight norm ||a||: 1.2382e+08
+rel backward err: 3.5805e-03
+Error computation time: 13.465s
+Job done!
+
+N:256, hetero_16 
+l: 3.54 | foam: 1.0000
+Stage 1-1: time for initialization: 0.156s
+Stage 1-2: time for generating local problems: 32.572s
+Detail 1-2: pre stage: 0.000s | parallel max: 0.979s
+Stage 2: time for local SVDs for additive Schwarz: 0.649s
+Detail 2: pre stage: 0.269s | parallel max: 0.020s
+Stage 3: time for solving generalized eigvalue problems: 1.450s
+Detail 3: pre stage: 0.004s | parallel max: 0.014s | post stage: 0.002s
+Stage 4-1: time for assembling the coarse problem: 0.148s
+Stage 4-2: time for solving the coarse problem by Cholesky: 0.004s | coarse size: 1161
+Stage 5-1: time for preparing CG: 0.092s
+problem size: 58440
+approx cond: 1.8445e+04
+Stage 5-2: total time for Main CG: 66.679s
+Stage 6: time for computing the solution: 0.402s
+Detail 6: 6-1 (serial): 0.004s | 6-2 (serial): 0.001s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.007s
+Setup time: (serial|parallel): 2.342s | 0.552s
+Solve time: (serial|parallel): 67.081s | 66.691s
+Memory Peak: 20.652GiB
+cg_cond iters:   697 | residual: 3.3267e-10
+Total time: 140.035s
+rel l2 error    : 1.2759e-03
+abs l2 error    : 5.9701e-06
+rel h1 error    : 1.1429e-02
+interior res    : 9.5233e-07
+cont res        : 5.5200e-09
+flux res        : 8.9162e-06
+max local PDE   : 2.7168e-04
+max local BC    : 7.7675e-07
+max cont jump   : 2.3436e-07
+max flux jump   : 5.2986e-04
+weight norm ||a||: 4.4382e+04
+rel backward err: 1.0030e-07
+Error computation time: 180.031s
+Job done!
+
+N:1024, hetero_16 
+l: 3.54 | foam: 1.0000
+Stage 1-1: time for initialization: 0.336s
+Stage 1-2: time for generating local problems: 128.477s
+Detail 1-2: pre stage: 0.001s | parallel max: 1.040s
+Stage 2: time for local SVDs for additive Schwarz: 2.535s
+Detail 2: pre stage: 1.149s | parallel max: 0.067s
+Stage 3: time for solving generalized eigvalue problems: 6.130s
+Detail 3: pre stage: 0.007s | parallel max: 0.013s | post stage: 0.004s
+Stage 4-1: time for assembling the coarse problem: 0.720s
+Stage 4-2: time for solving the coarse problem by Cholesky: 0.139s | coarse size: 8457
+Stage 5-1: time for preparing CG: 0.314s
+problem size: 241800
+approx cond: 3.8756e+05
+Stage 5-2: total time for Main CG: 441.133s
+Stage 6: time for computing the solution: 1.368s
+Detail 6: 6-1 (serial): 0.023s | 6-2 (serial): 0.022s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.009s
+Setup time: (serial|parallel): 9.838s | 2.413s
+Solve time: (serial|parallel): 442.500s | 441.186s
+Memory Peak: 81.251GiB
+cg_cond iters:  1000 | residual: 3.5469e-06
+Total time: 841.821s
+rel l2 error    : 1.2756e-03
+abs l2 error    : 5.9706e-06
+rel h1 error    : 7.4956e-03
+interior res    : 2.0216e-05
+cont res        : 2.2543e-07
+flux res        : 1.7356e-05
+max local PDE   : 8.0873e-03
+max local BC    : 1.6942e-06
+max cont jump   : 1.6983e-05
+max flux jump   : 2.1125e-03
+weight norm ||a||: 1.7584e+05
+rel backward err: 2.2309e-06
+Error computation time: 1091.486s
+Job done!
+
+
+FD3-Full
+
+N:4, hetero_16 
+l: 3.54 | foam: 1.0000
+Stage 1-1: time for initialization: 0.088s
+Stage 1-2: time for generating local problems: 1.454s
+Detail 1-2: pre stage: 0.000s | parallel max: 1.062s
+Stage 2: time for local SVDs for additive Schwarz: 0.004s
+Detail 2: pre stage: 0.002s | parallel max: 0.000s
+Stage 3: time for solving generalized eigvalue problems: 0.021s
+Detail 3: pre stage: 0.000s | parallel max: 0.008s | post stage: 0.000s
+Stage 4-1: time for assembling the coarse problem: 0.001s
+Stage 4-2: time for solving the coarse problem by Cholesky: 0.000s | coarse size: 0
+Stage 5-1: time for preparing CG: 0.001s
+problem size: 480
+approx cond: 1.5720e+00
+Stage 5-2: total time for Main CG: 0.008s
+Stage 6: time for computing the solution: 0.001s
+Detail 6: 6-1 (serial): 0.000s | 6-2 (serial): 0.000s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.000s
+Setup time: (serial|parallel): 0.026s | 0.012s
+Solve time: (serial|parallel): 0.009s | 0.009s
+Memory Peak: 1.593GiB
+cg_cond iters:     8 | residual: 3.5868e-09
+Total time: 1.712s
+rel l2 error    : 9.2462e-01
+abs l2 error    : 4.3282e-03
+rel h1 error    : 1.4219e+00
+interior res    : 8.4959e+00
+cont res        : 4.8575e-03
+flux res        : 2.2734e+01
+max local PDE   : 5.0424e+02
+max local BC    : 4.6351e-02
+max cont jump   : 4.1082e-02
+max flux jump   : 2.3022e+02
+weight norm ||a||: 1.2218e+10
+rel backward err: 8.6111e-01
+Error computation time: 0.221s
+Job done!
+
+N:16, hetero_16 
+l: 3.54 | foam: 1.0000
+Stage 1-1: time for initialization: 0.088s
+Stage 1-2: time for generating local problems: 2.755s
+Detail 1-2: pre stage: 0.000s | parallel max: 0.960s
+Stage 2: time for local SVDs for additive Schwarz: 0.018s
+Detail 2: pre stage: 0.008s | parallel max: 0.000s
+Stage 3: time for solving generalized eigvalue problems: 0.127s
+Detail 3: pre stage: 0.000s | parallel max: 0.012s | post stage: 0.000s
+Stage 4-1: time for assembling the coarse problem: 0.004s
+Stage 4-2: time for solving the coarse problem by Cholesky: 0.000s | coarse size: 4
+Stage 5-1: time for preparing CG: 0.002s
+problem size: 2904
+approx cond: 1.8707e+00
+Stage 5-2: total time for Main CG: 0.046s
+Stage 6: time for computing the solution: 0.003s
+Detail 6: 6-1 (serial): 0.000s | 6-2 (serial): 0.000s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.000s
+Setup time: (serial|parallel): 0.151s | 0.027s
+Solve time: (serial|parallel): 0.049s | 0.046s
+Memory Peak: 2.407GiB
+cg_cond iters:    11 | residual: 2.1604e-09
+Total time: 3.560s
+rel l2 error    : 1.0445e+00
+abs l2 error    : 4.8877e-03
+rel h1 error    : 1.5865e+00
+interior res    : 3.9092e+00
+cont res        : 2.1914e-03
+flux res        : 1.0980e+01
+max local PDE   : 4.3828e+02
+max local BC    : 2.1558e-02
+max cont jump   : 2.8819e-02
+max flux jump   : 1.4313e+02
+weight norm ||a||: 1.0163e+10
+rel backward err: 3.9717e-01
+Error computation time: 0.797s
+Job done!
+
+N:64, hetero_16 
+l: 3.54 | foam: 1.0000
+Stage 1-1: time for initialization: 0.097s
+Stage 1-2: time for generating local problems: 9.014s
+Detail 1-2: pre stage: 0.000s | parallel max: 0.927s
+Stage 2: time for local SVDs for additive Schwarz: 0.165s
+Detail 2: pre stage: 0.062s | parallel max: 0.001s
+Stage 3: time for solving generalized eigvalue problems: 0.667s
+Detail 3: pre stage: 0.000s | parallel max: 0.014s | post stage: 0.000s
+Stage 4-1: time for assembling the coarse problem: 0.028s
+Stage 4-2: time for solving the coarse problem by Cholesky: 0.000s | coarse size: 36
+Stage 5-1: time for preparing CG: 0.025s
+problem size: 13608
+approx cond: 5.3892e+02
+Stage 5-2: total time for Main CG: 3.333s
+Stage 6: time for computing the solution: 0.090s
+Detail 6: 6-1 (serial): 0.001s | 6-2 (serial): 0.000s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.005s
+Setup time: (serial|parallel): 0.886s | 0.130s
+Solve time: (serial|parallel): 3.423s | 3.339s
+Memory Peak: 5.892GiB
+cg_cond iters:   187 | residual: 1.0422e-09
+Total time: 16.037s
+rel l2 error    : 3.1428e-01
+abs l2 error    : 1.4706e-03
+rel h1 error    : 1.7549e+00
+interior res    : 3.3517e-02
+cont res        : 2.7532e-03
+flux res        : 1.1087e-01
+max local PDE   : 5.1979e+00
+max local BC    : 1.3827e-02
+max cont jump   : 4.7038e-02
+max flux jump   : 1.8723e+00
+weight norm ||a||: 1.2382e+08
+rel backward err: 3.5003e-03
+Error computation time: 13.655s
+Job done!
+
+N:256, hetero_16 
+l: 3.54 | foam: 1.0000
+Stage 1-1: time for initialization: 0.140s
+Stage 1-2: time for generating local problems: 32.724s
+Detail 1-2: pre stage: 0.000s | parallel max: 0.989s
+Stage 2: time for local SVDs for additive Schwarz: 0.794s
+Detail 2: pre stage: 0.318s | parallel max: 0.023s
+Stage 3: time for solving generalized eigvalue problems: 2.961s
+Detail 3: pre stage: 0.001s | parallel max: 0.014s | post stage: 0.000s
+Stage 4-1: time for assembling the coarse problem: 0.189s
+Stage 4-2: time for solving the coarse problem by Cholesky: 0.007s | coarse size: 2177
+Stage 5-1: time for preparing CG: 0.087s
+problem size: 58440
+approx cond: 1.0377e+04
+Stage 5-2: total time for Main CG: 44.142s
+Stage 6: time for computing the solution: 0.455s
+Detail 6: 6-1 (serial): 0.006s | 6-2 (serial): 0.003s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.007s
+Setup time: (serial|parallel): 4.038s | 0.638s
+Solve time: (serial|parallel): 44.597s | 44.158s
+Memory Peak: 20.555GiB
+cg_cond iters:   453 | residual: 1.5179e-10
+Total time: 109.243s
+rel l2 error    : 1.2759e-03
+abs l2 error    : 5.9701e-06
+rel h1 error    : 1.1429e-02
+interior res    : 9.4138e-07
+cont res        : 5.5198e-09
+flux res        : 8.9164e-06
+max local PDE   : 2.8643e-04
+max local BC    : 7.7675e-07
+max cont jump   : 2.3438e-07
+max flux jump   : 5.2988e-04
+weight norm ||a||: 4.4382e+04
+rel backward err: 9.9232e-08
+Error computation time: 122.291s
+Job done!
+
+N:1024, hetero_16 
+l: 3.54 | foam: 1.0000
+Stage 1-1: time for initialization: 0.343s
+Stage 1-2: time for generating local problems: 127.132s
+Detail 1-2: pre stage: 0.001s | parallel max: 1.041s
+Stage 2: time for local SVDs for additive Schwarz: 2.879s
+Detail 2: pre stage: 1.104s | parallel max: 0.062s
+Stage 3: time for solving generalized eigvalue problems: 12.658s
+Detail 3: pre stage: 0.007s | parallel max: 0.023s | post stage: 0.000s
+Stage 4-1: time for assembling the coarse problem: 1.295s
+Stage 4-2: time for solving the coarse problem by Cholesky: 0.932s | coarse size: 16866
+Stage 5-1: time for preparing CG: 0.391s
+problem size: 241800
+approx cond: 2.9527e+05
+Stage 5-2: total time for Main CG: 475.961s
+Stage 6: time for computing the solution: 1.290s
+Detail 6: 6-1 (serial): 0.028s | 6-2 (serial): 0.076s | 6-3 (parallel max): 0.000s | 6-4 (parallel max): 0.000s | 6-5 (parallel max): 0.008s
+Setup time: (serial|parallel): 18.155s | 3.813s
+Solve time: (serial|parallel): 477.251s | 476.073s
+Memory Peak: 84.308GiB
+cg_cond iters:  1000 | residual: 4.0406e-07
+Total time: 942.911s
+rel l2 error    : 1.2759e-03
+abs l2 error    : 5.9722e-06
+rel h1 error    : 7.2624e-03
+interior res    : 4.6446e-06
+cont res        : 4.4566e-08
+flux res        : 3.6446e-06
+max local PDE   : 1.9489e-03
+max local BC    : 4.6124e-07
+max cont jump   : 2.2448e-06
+max flux jump   : 2.8909e-04
+weight norm ||a||: 3.2145e+04
+rel backward err: 5.0378e-07
+Error computation time: 1063.144s
+Job done!
+
