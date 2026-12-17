@@ -28,7 +28,7 @@ labels = ['FD3','FD3-RB','FD3-geo','DDELM']
 t_offsets_list = [ # 1e-13
     [.154,.135,.088,.174], # Poisson
     [.171,.165,.100,.048], # Wave
-    [.367,.221,.128,.167], # Stokes
+    [.288,.214,.185,.062], # Stokes
 ]
 
 PALETTE = [
