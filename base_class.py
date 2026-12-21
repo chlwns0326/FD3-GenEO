@@ -2553,6 +2553,20 @@ class YKDD(ABC):
         print(f'rel backward err: {rel_backward_err:.4e}')
         print(f'rec  rel CG res : {rec_rel_cg_vec[-1]:.4e}')
         print(f'true rel CG res : {true_rel_cg_vec[-1]:.4e}')
+        
+        # ---------------------------------------------------------------------
+        # 5. Compute min/max singular values and condition numbers across all subdomains
+        # ---------------------------------------------------------------------
+        s_max_list, s_min_list, cond_list = [], [], []
+        for K_i in K:
+            sv = torch.linalg.svdvals(K_i)
+            s_max_list.append(sv[0].item())
+            s_min_list.append(sv[-1].item())
+            cond_list.append((sv[0] / sv[-1]).item())
+
+        print(f'sigma_max range : {min(s_max_list):.4e} -- {max(s_max_list):.4e}')
+        print(f'sigma_min range : {min(s_min_list):.4e} -- {max(s_min_list):.4e}')
+        print(f'cond(K_i) range : {min(cond_list):.4e} -- {max(cond_list):.4e}')
 
         return {
             "iters": iters_vec,
